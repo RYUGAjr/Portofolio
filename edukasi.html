@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi — Imam Arif Prastyo, S.Kom.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="edukasi.css">
+</head>
+<body>
+
+    <!-- BAGIAN 1: FULL HERO BANNER GEDUNG UNPAM + KARTU TEKS REFERENSI -->
+    <section class="edu-hero-wrapper">
+        <!-- Gambar Full Layar Penuh Tanpa Garis Hitam Samping -->
+        <img id="edu-banner-img" class="edu-banner-bg" src="img/kampus.png" alt="Universitas Pamulang">
+
+        <!-- Gradasi Tipis di Atas agar Menu Terbaca Jelas -->
+        <div class="edu-top-gradient"></div>
+
+        <!-- Navbar Melayang di Atas Banner -->
+        <header class="topbar topbar-overlay">
+            <a href="index.html" class="brand-name">IMAM ARIF PRASTYO</a>
+
+            <nav class="nav-tabs">
+                <a href="index.html" class="tab-link">Home</a>
+                <a href="about.html" class="tab-link">Tentang Saya</a>
+                <a href="edukasi.html" class="tab-link active">Edukasi</a>
+                <a href="pengalaman.html" class="tab-link">Pengalaman</a>
+                <a href="project.html" class="tab-link">Project</a>
+                <a href="sertifikat.html" class="tab-link">Sertifikat</a>
+                <a href="kontak.html" class="tab-link">Kontak</a>
+            </nav>
+
+        </header>
+
+        <!-- Kotak Teks Biru Transparan di Sisi Kiri (Sesuai Referensi) -->
+        <div class="edu-hero-content">
+            <div class="edu-glass-card" id="edu-editable-card" contenteditable="true" spellcheck="false" title="Klik teks untuk mengedit langsung">
+                <span class="gold-heading">Pendidikan</span>
+                <h1 class="white-degree">Sarjana Komputer (S.Kom.)<br>Universitas Pamulang</h1>
+                <p class="italic-major">Program Studi Teknik Informatika</p>
+                
+                <p class="edu-desc-text">
+                    Menyelesaikan studi sarjana Teknik Informatika dengan penguasaan mendalam pada pemrograman, struktur data, manajemen basis data relasional (SQL), rekayasa perangkat lunak, serta penambangan data (<em>data mining</em>).
+                </p>
+
+                <div class="edu-bottom-highlights">
+                    <span class="gold-sub">Gelar Sarjana Komputer (S.Kom.)</span>
+                    <strong class="white-gpa">IPK Akhir 3.52 / 4.00</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BAGIAN 2: SKRIPSI & TRAINING YANG PERNAH DIIKUTI (DI BAWAH BANNER) -->
+    <main class="edu-content-container">
+        
+        <!-- Ringkasan Penelitian Skripsi -->
+        <section class="thesis-strip">
+            <div class="thesis-badge">
+                <i class="ph ph-graduation-cap"></i>
+                <span>Tugas Akhir / Project Work</span>
+            </div>
+            <div class="thesis-info">
+                <h3>SCHOOL INFORMATION SYSTEM (SIS) BERBASIS WEB PADA
+TK JAKARTA ISLAMIC SCHOOL (JISc) JOGLO</h3>
+                <p>Merancang dan membangun aplikasi web full-stack untuk manajemen informasi akademik dan pendaftaran peserta kegiatan secara daring dengan struktur basis data relasional yang terintegrasi dan  telah memperoleh pengakuan resmi berupa Sertifikat Hak Kekayaan Intelektual (HAKI).</p>
+            </div>
+        </section>
+
+        <!-- Daftar Training & Pelatihan -->
+        <section class="training-section">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Pengembangan Kompetensi</span>
+                    <h2>Pelatihan yang Pernah Diikuti</h2>
+                </div>
+                <span class="header-note">Sertifikasi & Bootcamp Intensif</span>
+            </div>
+
+            <div class="training-grid">
+                <article class="training-card">
+                    <div class="t-card-top">
+                        <span class="t-provider">IBM SkillsBuild</span>
+                        <span class="t-date">November 2025</span>
+                    </div>
+                    <h3>Generative AI & Langflow Workflow</h3>
+                    <p>Membangun alur kerja otomatisasi berbasis AI menggunakan Langflow dan teknik <em>prompt engineering</em> untuk menganalisis sentimen ulasan pelanggan serta menghasilkan ringkasan eksekutif secara otomatis.</p>
+                    <div class="t-tags">
+                        <span>Langflow</span>
+                        <span>Generative AI</span>
+                        <span>Sentiment Analysis</span>
+                    </div>
+                </article>
+                <article class="training-card">
+                    <div class="t-card-top">
+                        <span class="t-provider">IBM SkillsBuild</span>
+                        <span class="t-date">November 2025</span>
+                    </div>
+                    <h3>Getting Started with Data</h3>
+                    <p>Mempelajari konsep fundamental data, mulai dari pengumpulan, pembersihan (data cleaning), hingga pengolahan data terstruktur maupun tidak terstruktur untuk mendukung analisis dan pengambilan keputusan berbasis data.</p>
+                    <div class="t-tags">
+                        <span>Data Fundamentals</span>
+                        <span>Data Analysis</span>
+                        <span>Data Processing</span>
+                    </div>
+                </article>
+                <article class="training-card">
+                    <div class="t-card-top">
+                        <span class="t-provider">IBM SkillsBuild</span>
+                        <span class="t-date">November 2025</span>
+                    </div>
+                    <h3>Classifying Data Using IBM Granite</h3>
+                    <p>Menerapkan model AI IBM Granite dan teknik prompt engineering untuk melakukan klasifikasi data teks secara otomatis, mulai dari mengkategorikan informasi berdasarkan label tertentu hingga mengekstraksi pola untuk mempercepat pengolahan data.</p>
+                    <div class="t-tags">
+                        <span>IBM Granite</span>
+                        <span>Data Classification</span>
+                        <span>Prompt Engineering</span>
+                    </div>
+                </article>
+                <article class="training-card">
+                    <div class="t-card-top">
+                        <span class="t-provider">IBM SkillsBuild</span>
+                        <span class="t-date">November 2025</span>
+                    </div>
+                    <h3>Unleashing the Power of AI Agents</h3>
+                    <p>Mempelajari konsep dan arsitektur AI Agents yang otonom, mulai dari cara kerja penalaran (reasoning), perencanaan tugas, hingga pemanfaatan tools eksternal untuk mengotomatisasi alur kerja dan menyelesaikan masalah secara mandiri.</p>
+                    <div class="t-tags">
+                        <span>AI Agents</span>
+                        <span>Workflow Automation</span>
+                        <span>Generative AI</span>
+                    </div>
+                </article>
+                <article class="training-card">
+                    <div class="t-card-top">
+                        <span class="t-provider">RevoU</span>
+                        <span class="t-date">November 2026</span>
+                    </div>
+                    <h3>Mini Course Data Analytics</h3>
+                    <p>Mengikuti pelatihan intensif pengenalan Data Analytics dalam bisnis, mencakup perbedaan peran Data Analytics, Data Science, dan Business Intelligence, tahapan analisis data untuk menghasilkan insight, serta praktik simulasi pengolahan database dan query menggunakan SQL (BigQuery) yang terintegrasi dengan AI.</p>
+                    <div class="t-tags">
+                        <span>SQL</span>
+                        <span>Data Analytics</span>
+                        <span>Business Intelligence</span>
+                    </div>
+                </article>
+                <!-- Training 1 -->
+                <article class="training-card">
+                    <div class="t-card-top">
+                        <span class="t-provider">RevoU</span>
+                        <span class="t-date">Februari 2025</span>
+                    </div>
+                    <h3>Intro to Data Analytics</h3>
+                    <p>Mempelajari alur kerja analisis data end-to-end mulai dari pembersihan data (<em>data cleaning</em>), analisis eksploratif (EDA), hingga penyusunan rekomendasi bisnis menggunakan Python (Pandas, Matplotlib, Seaborn) pada studi kasus 1.000 transaksi supermarket.</p>
+                    <div class="t-tags">
+                        <span>Python</span>
+                        <span>EDA</span>
+                        <span>Data Visualization</span>
+                    </div>
+                </article>
+
+                <!-- Training 2 -->
+                <article class="training-card">
+                    <div class="t-card-top">
+                        <span class="t-provider">DQLab</span>
+                        <span class="t-date">Juni 2024</span>
+                    </div>
+                    <h3>Study Case Bootcamp Data Analyst with Excel</h3>
+                    <p>Pelatihan intensif pengolahan data transaksi ritel skala besar (7.731 baris data lintas 25 SKU) untuk menyusun laporan tren penjualan bulanan dan performa kategori produk menggunakan Pivot Table, VLOOKUP, SUMIFS, dan fungsi logika.</p>
+                    <div class="t-tags">
+                        <span>Microsoft Excel</span>
+                        <span>Pivot Table</span>
+                        <span>VLOOKUP & SUMIFS</span>
+                    </div>
+                </article>
+
+                <!-- Training 3 -->
+                <article class="training-card">
+                    <div class="t-card-top">
+                        <span class="t-provider">DQLab</span>
+                        <span class="t-date">Juni 2024</span>
+                    </div>
+                    <h3>Mini Bootcamp: Introduction to Data Analytics (Excel, SQL, dan Python)</h3>
+                    <p>Mempelajari fondasi analisis data menggunakan tiga tools utama (Microsoft Excel, SQL, dan Python), mulai dari proses pembersihan (data cleaning), manipulasi dan query database, hingga eksplorasi data untuk menghasilkan insight bisnis.</p>
+                    <div class="t-tags">
+                        <span>Data Analytics</span>
+                        <span>Microsoft Excel</span>
+                        <span>Python</span>
+                        <span>SQL</span>
+                    </div>
+                </article>
+
+                <!-- Training 5 -->
+                <article class="training-card">
+                    <div class="t-card-top">
+                        <span class="t-provider">Pelatihan Perkantoran</span>
+                        <span class="t-date">Tersertifikasi</span>
+                    </div>
+                    <h3>Microsoft Word & Microsoft Excel</h3>
+                    <p>Penguasaan penyusunan dokumentasi profesional terstruktur pada Microsoft Word serta pengolahan tabel, rumus perhitungan otomatis, dan penyajian grafik laporan pada Microsoft Excel.</p>
+                    <div class="t-tags">
+                        <span>Microsoft Excel</span>
+                        <span>Microsoft Word</span>
+                        <span>Administrasi Data</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="edukasi.js"></script>
+</body>
+</html>

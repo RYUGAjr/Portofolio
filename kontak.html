@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak — Imam Arif Prastyo, S.Kom.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="kontak.css">
+</head>
+<body>
+
+    <section class="contact-hero-wrapper">
+        <!-- Gambar Banner Monokrom CONTACT ME -->
+        <img class="contact-banner-bg" src="img/kontak.jpeg" alt="Contact Me — Imam Arif Prastyo">
+
+        <!-- Gradasi Gelap Atas & Bawah -->
+        <div class="contact-gradient-overlay"></div>
+
+        <!-- NAVBAR 7 MENU OVERLAY -->
+        <header class="topbar topbar-overlay">
+            <a href="index.html" class="brand-name">IMAM ARIF PRASTYO</a>
+
+            <nav class="nav-tabs">
+                <a href="index.html" class="tab-link">Home</a>
+                <a href="about.html" class="tab-link">Tentang Saya</a>
+                <a href="edukasi.html" class="tab-link">Edukasi</a>
+                <a href="pengalaman.html" class="tab-link">Pengalaman</a>
+                <a href="project.html" class="tab-link">Project</a>
+                <a href="sertifikat.html" class="tab-link">Sertifikat</a>
+                <a href="kontak.html" class="tab-link active">Kontak</a>
+            </nav>
+        </header>
+
+        <!-- BAGIAN BAWAH BANNER: PHONE NUMBER, EMAIL & BUTTON URL LINKEDIN -->
+        <div class="contact-bottom-area">
+            <div class="contact-dock">
+                
+                <!-- 1. PHONE NUMBER (Edit langsung teks di bawah) -->
+                <div class="contact-item">
+                    <div class="c-icon"><i class="ph ph-phone"></i></div>
+                    <div class="c-text">
+                        <span class="c-label">Phone / WhatsApp</span>
+                        <strong id="contact-phone">+62 812-3456-7890</strong>
+                    </div>
+                    <button class="copy-mini-btn" data-copy-target="contact-phone" title="Salin Nomor Telepon">
+                        <i class="ph ph-copy"></i>
+                    </button>
+                </div>
+
+                <div class="dock-divider"></div>
+
+                <!-- 2. EMAIL (Edit langsung teks di bawah) -->
+                <div class="contact-item">
+                    <div class="c-icon"><i class="ph ph-envelope-simple"></i></div>
+                    <div class="c-text">
+                        <span class="c-label">Email Address</span>
+                        <strong id="contact-email">imamarifprastyo@gmail.com</strong>
+                    </div>
+                    <button class="copy-mini-btn" data-copy-target="contact-email" title="Salin Alamat Email">
+                        <i class="ph ph-copy"></i>
+                    </button>
+                </div>
+
+                <div class="dock-divider"></div>
+
+                <!-- 3. LINKEDIN (Ganti href dengan link profil LinkedIn Anda) -->
+                <a href="https://www.linkedin.com/in/www.linkedin.com/in/imam-arif-prastyo-62463b354" target="_blank" rel="noopener noreferrer" class="btn-linkedin">
+                    <i class="ph-fill ph-linkedin-logo"></i>
+                    <span>LinkedIn Profile</span>
+                    <i class="ph ph-arrow-up-right"></i>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- NOTIFIKASI TOAST SALIN -->
+    <div id="copy-toast" class="copy-toast">Berhasil disalin ke clipboard!</div>
+
+    <script src="kontak.js"></script>
+</body>
+</html>

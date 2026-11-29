@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project — Imam Arif Prastyo, S.Kom.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+    <div class="proj-container">
+        <header class="topbar">
+            <a href="index.html" class="brand-name">IMAM ARIF PRASTYO</a>
+
+            <nav class="nav-tabs">
+                <a href="index.html" class="tab-link">Home</a>
+                <a href="about.html" class="tab-link">Tentang Saya</a>
+                <a href="edukasi.html" class="tab-link">Edukasi</a>
+                <a href="pengalaman.html" class="tab-link">Pengalaman</a>
+                <a href="project.html" class="tab-link active">Project</a>
+                <a href="sertifikat.html" class="tab-link">Sertifikat</a>
+                <a href="kontak.html" class="tab-link">Kontak</a>
+            </nav>
+        </header>
+
+        <main class="proj-main">
+            <section class="proj-header-bar">
+                <div>
+                    <span class="eyebrow">Portofolio Karya & Analisis</span>
+                    <h1>Project Data Analytics, Sistem Web & AI</h1>
+                    <p>Kumpulan studi kasus analisis data empiris, pemodelan machine learning, pengembangan sistem terregistrasi HAKI, dan alur kerja AI.</p>
+                </div>
+
+                <div class="filter-pills" id="proj-filters">
+                    <button class="filter-btn active" data-filter="all">Semua (5)</button>
+                    <button class="filter-btn" data-filter="data">Data Analytics & ML</button>
+                    <button class="filter-btn" data-filter="web">Web & Database</button>
+                    <button class="filter-btn" data-filter="ai">AI Workflow</button>
+                </div>
+            </section>
+
+            <section class="projects-alternating-list">
+                <!-- PROJECT 1 (GAMBAR KANAN) -->
+                <article class="proj-card" data-category="ai">
+                    <div class="proj-grid">
+                        <div class="proj-details">
+                            <div class="proj-meta-top">
+                                <span class="cat-badge ai-badge">Generative AI & NLP</span>
+                                <span class="proj-number">01 / Capstone AI</span>
+                            </div>
+                            <h2>E-Commerce Laptop Review & Sentiment Analyzer</h2>
+                            <h3 class="proj-subtitle">Alur Kerja Otomatisasi Analisis Ulasan Berbasis Langflow</h3>
+                            <p class="proj-summary">
+                                Membangun pipeline analisis teks berbasis kecerdasan buatan menggunakan <strong>Langflow</strong> untuk merangkum ribuan ulasan produk laptop e-commerce menjadi wawasan produk dan klasifikasi sentimen.
+                            </p>
+                            <ul class="proj-bullets">
+                                <li>Memproses atribut ulasan (<em>Product_name, Review, Rating 1–5</em>) untuk mengekstrak sentimen terkait performa perangkat keras, harga, kualitas merek, dan pengiriman.</li>
+                                <li>Mengonfigurasi rantai prompt terstruktur guna menghasilkan ringkasan eksekutif otomatis sekaligus memverifikasi korelasi antara teks ulasan dan skor rating.</li>
+                            </ul>
+                            <div class="tech-stack-row">
+                                <span>Langflow</span>
+                                <span>Generative AI</span>
+                                <span>Prompt Engineering</span>
+                                <span>Sentiment Analysis</span>
+                            </div>
+                        </div>
+
+                        <div class="proj-media-box">
+                            <div class="media-frame" data-preview-title="E-Commerce Laptop Review Analyzer — Langflow">
+                                <img src="img/langflow.png" alt="Workflow Langflow Review Analyzer" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proj-card media-left" data-category="data">
+                    <div class="proj-grid">
+                        <div class="proj-details">
+                            <div class="proj-meta-top">
+                                <span class="cat-badge data-badge">DATA ANALYTICS & BI</span>
+                                <span class="proj-number">02 / Data Visualization</span>
+                            </div>
+                            <h2>Interactive Sales Analytics & Performance Dashboard</h2>
+                            <h3 class="proj-subtitle">Visualisasi Data Penjualan Interaktif Berbasis Web</h3>
+                            <p class="proj-summary">
+                                Membangun dashboard analitik interaktif berbasis web menggunakan <strong>HTML, Tailwind CSS, Vanilla JavaScript, dan Chart.js</strong> untuk mengolah <strong>200 catatan transaksi penjualan</strong> tahun 2023 dengan total pendapatan <strong>$1,065,600.71</strong> (4.698 unit terjual) menjadi wawasan bisnis yang terukur.
+                            </p>
+                            <ul class="proj-bullets">
+                                <li>Melakukan pembersihan serta normalisasi data langsung dari sumber CSV (<em>200_sales_data.csv</em>) menggunakan <strong>PapaParse</strong>, termasuk menangani anomali pergeseran kolom dan menghitung metrik KPI secara dinamis.</li>
+                                <li>Merancang <strong>10 visualisasi interaktif</strong>—mencakup <em>Monthly Sales Trend</em>, korelasi <em>Discount vs Sales (Scatter Plot)</em>, serta distribusi per <em>Region, Product Category, Sales Rep,</em> dan <em>Sales Channel</em>.</li>
+                                <li>Menerapkan sistem <strong>filter multi-dimensi</strong> (<em>Region, Category, Customer Type, Channel</em>) yang memperbarui seluruh KPI dan grafik secara <em>real-time</em> tanpa memuat ulang halaman.</li>
+                            </ul>
+                            <div class="tech-stack-row">
+                                <span>HTML5 & Tailwind CSS</span>
+                                <span>Vanilla JavaScript</span>
+                                <span>Chart.js</span>
+                                <span>PapaParse (CSV)</span>
+                                <span>Data Visualization</span>
+                            </div>
+                        </div>
+
+                        <div class="proj-media-box">
+                            <div class="media-frame" data-preview-title="Interactive Sales Analytics Dashboard (2023)">
+                                <img src="img/bob.png" alt="Interactive Sales Analytics Dashboard" onerror="this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.style.display='flex';">
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PROJECT 2 (GAMBAR KIRI) -->
+                <article class="proj-card " data-category="data">
+                    <div class="proj-grid">
+                        <div class="proj-details">
+                            <div class="proj-meta-top">
+                                <span class="cat-badge data-badge">Business & Retail Analytics</span>
+                                <span class="proj-number">03 / DQLab Bootcamp</span>
+                            </div>
+                            <h2>Analisis Performa Penjualan Ritel 7.731 Transaksi (25 SKU)</h2>
+                            <h3 class="proj-subtitle">Studi Kasus Evaluasi Permintaan & Kategori Produk</h3>
+                            <p class="proj-summary">
+                                Mengolah dan mengagregasi <strong>7.731 catatan transaksi ritel</strong> (Januari–April 2017) lintas <strong>25 kode produk (SKU)</strong> dan 5 kategori dengan total volume <strong>15.532 unit terjual</strong> menggunakan Microsoft Excel.
+                            </p>
+                            <ul class="proj-bullets">
+                                <li>Menyusun laporan tren bulanan dinamis menggunakan <strong>Pivot Table, SUMIFS, COUNTIFS, VLOOKUP, dan Data Sorting</strong> untuk memetakan fluktuasi permintaan kuartal pertama.</li>
+                                <li>Mengidentifikasi puncak permintaan pada bulan <strong>Maret (4.860 unit)</strong> dibanding Januari (4.579 unit) dan Februari (4.353 unit).</li>
+                                <li>Menemukan kategori <strong>Aksesoris (AKS)</strong> dan <strong>Bawahan (BWH)</strong> sebagai kontributor terbesar untuk dasar strategi pengadaan stok.</li>
+                            </ul>
+                            <div class="tech-stack-row">
+                                <span>Microsoft Excel</span>
+                                <span>Pivot Table</span>
+                                <span>SUMIFS & COUNTIFS</span>
+                                <span>VLOOKUP</span>
+                                <span>Retail Analytics</span>
+                            </div>
+                        </div>
+
+                        <div class="proj-media-box">
+                            <div class="media-frame" data-preview-title="Analisis Penjualan Ritel 7.731 Transaksi">
+                                <img src="img/excel.png" alt="Dashboard Excel Penjualan Ritel" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PROJECT 3 (GAMBAR KANAN) -->
+                <article class="proj-card media-left" data-category="data">
+                    <div class="proj-grid">
+                        <div class="proj-details">
+                            <div class="proj-meta-top">
+                                <span class="cat-badge data-badge">Exploratory Data Analysis</span>
+                                <span class="proj-number">04 / RevoU Case Study</span>
+                            </div>
+                            <h2>EDA & Visualisasi Performa Cabang Supermarket</h2>
+                            <h3 class="proj-subtitle">Analisis 1.000 Transaksi & 10 Variabel Pelanggan</h3>
+                            <p class="proj-summary">
+                                Melakukan pembersihan dataset, analisis statistik eksploratif, dan visualisasi data end-to-end menggunakan <strong>Python</strong> pada Google Colab untuk mengevaluasi kontribusi setiap lini produk supermarket.
+                            </p>
+                            <ul class="proj-bullets">
+                                <li>Memvalidasi konsistensi tipe data, menangani potensi duplikasi, dan melakukan agregasi metrik pendapatan menggunakan <strong>Pandas dan NumPy</strong>.</li>
+                                <li>Mengungkap lini <em>Kesehatan dan Kecantikan</em> sebagai kategori berpendapatan terendah (<strong>$46.851,18 dari 152 transaksi</strong>) serta memetakan perbedaan pola belanja berdasarkan gender.</li>
+                                <li>Merancang grafik perbandingan berbasis <strong>Matplotlib dan Seaborn</strong> untuk merumuskan rekomendasi promosi terarah.</li>
+                            </ul>
+                            <div class="tech-stack-row">
+                                <span>Python</span>
+                                <span>Pandas</span>
+                                <span>Matplotlib</span>
+                                <span>Seaborn</span>
+                                <span>Google Colab</span>
+                            </div>
+                        </div>
+
+                        <div class="proj-media-box">
+                            <div class="media-frame" data-preview-title="EDA & Visualisasi Supermarket (Python)">
+                                <img src="img/gocol.png" alt="Visualisasi Python Supermarket" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PROJECT 4 (GAMBAR KIRI) -->
+                <article class="proj-card " data-category="web">
+                    <div class="proj-grid">
+                        <div class="proj-details">
+                            <div class="proj-meta-top">
+                                <span class="cat-badge web-badge">Full Stack Web & Terdaftar HAKI</span>
+                                <span class="proj-number">05 / Sistem Informasi</span>
+                            </div>
+                            <h2>Sistem Informasi & Pendaftaran Event Berbasis Web</h2>
+                            <h3 class="proj-subtitle">Aplikasi Web Terdaftar Hak Kekayaan Intelektual (HAKI)</h3>
+                            <p class="proj-summary">
+                                Merancang dan membangun aplikasi web full-stack untuk manajemen informasi akademik dan pendaftaran peserta kegiatan secara daring dengan struktur basis data relasional yang terintegrasi.
+                            </p>
+                            <ul class="proj-bullets">
+                                <li>Membangun modul autentikasi pengguna, pengelolaan jadwal kegiatan, serta formulir registrasi tervalidasi menggunakan <strong>PHP 8.2, JavaScript, HTML5, dan CSS3</strong>.</li>
+                                <li>Merancang skema tabel relasional pada <strong>MySQL</strong> untuk menjaga integritas data pendaftar dan mempermudah ekspor rekapitulasi peserta.</li>
+                                <li>Karya perangkat lunak sistem informasi telah memperoleh pengakuan resmi berupa <strong>Sertifikat Hak Kekayaan Intelektual (HAKI)</strong>.</li>
+                            </ul>
+                            <div class="tech-stack-row">
+                                <span>PHP 8.2</span>
+                                <span>MySQL</span>
+                                <span>JavaScript</span>
+                                <span>HTML5 & CSS3</span>
+                                <span>HAKI Certified</span>
+                            </div>
+                        </div>
+
+                        <div class="proj-media-box">
+                            <div class="media-frame" data-preview-title="Sistem Informasi & Pendaftaran Event Web">
+                                <img src="img/jics.png" alt="Antarmuka Aplikasi Web" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                
+            </section>
+        </main>
+    </div>
+
+    <div id="proj-modal" class="modal-backdrop">
+        <div class="modal-card">
+            <button id="proj-modal-close" class="modal-close-btn" title="Tutup"><i class="ph ph-x"></i></button>
+            <img id="proj-modal-img" src="" alt="Pratinjau Project">
+            <div class="modal-caption">
+                <h4 id="proj-modal-title">Judul Project</h4>
+            </div>
+        </div>
+    </div>
+
+    <script src="project.js"></script>
+</body>
+</html>

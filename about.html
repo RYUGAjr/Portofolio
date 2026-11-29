@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me — Imam Arif Prastyo, S.Kom.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+    <div class="about-container">
+        <!-- NAVBAR 7 MENU -->
+        <header class="topbar">
+            <a href="index.html" class="brand-name">IMAM ARIF PRASTYO</a>
+
+            <nav class="nav-tabs">
+                <a href="index.html" class="tab-link">Home</a>
+                <a href="about.html" class="tab-link active">Tentang Saya</a>
+                <a href="edukasi.html" class="tab-link">Edukasi</a>
+                <a href="pengalaman.html" class="tab-link">Pengalaman</a>
+                <a href="project.html" class="tab-link">Project</a>
+                <a href="sertifikat.html" class="tab-link">Sertifikat</a>
+                <a href="kontak.html" class="tab-link">Kontak</a>
+            </nav>
+        </header>
+
+        <!-- KONTEN UTAMA ABOUT ME -->
+        <main class="about-main">
+
+            <!-- BARIS 1: PENJELASAN TENTANG SAYA (KIRI) & FOTO (KANAN) -->
+            <section class="intro-split-section">
+                <div class="intro-text-box">
+                    <span class="eyebrow">Tentang Saya</span>
+                    <h1>Imam Arif Prastyo, S.Kom.</h1>
+                    <p class="justify-para">
+                        Saya adalah lulusan S1 Teknik Informatika Universitas Pamulang (IPK 3.52) yang memadukan ketelitian analisis data dengan pemahaman arsitektur perangkat lunak dan basis data relasional. Fokus utama saya adalah mengolah data mentah menjadi wawasan bisnis yang terukur melalui pembersihan data (<em>data cleaning</em>), analisis eksploratif (EDA), serta visualisasi laporan yang informatif.
+                    </p>
+                    <p class="justify-para">
+                        Berpengalaman menangani ribuan data transaksi ritel dalam studi kasus industri, melakukan pemodelan klasterisasi K-Means untuk penelitian akademik, serta membangun aplikasi web yang telah memperoleh sertifikat Hak Kekayaan Intelektual (HAKI).
+                    </p>
+
+                    <div class="meta-pills">
+                        <div class="meta-item">
+                            <span>Domisili</span>
+                            <strong>Pagedangan, Kab. Tangerang, Banten</strong>
+                        </div>
+                        <div class="meta-item">
+                            <span>Fokus Karier</span>
+                            <strong>Data Analyst, BI Analyst, Web/IT</strong>
+                        </div>
+                        <div class="meta-item">
+                            <span>Bahasa</span>
+                            <strong>Indonesia (Aktif), Inggris (Teknis)</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FOTO DI SEBELAH KANAN -->
+                <div class="intro-photo-box">
+                    <div class="photo-card">
+                        <img id="about-profile-img" src="img/foto.jpeg" alt="Foto Imam Arif Prastyo" onerror="this.src='https://ui-avatars.com/api/?name=Imam+Arif+Prastyo&background=18181b&color=ffffff&size=400'">
+                        <input type="file" id="input-about-photo" accept="image/*" hidden>
+                    </div>
+                </div>
+            </section>
+
+            <!-- BARIS 2: KOMPETENSI & PERANGKAT TEKNIS -->
+            <section class="about-section-block">
+                <div class="block-header">
+                    <h2>Kompetensi & Perangkat Teknis</h2>
+                    <span>Hard Skills & Analytical Tools</span>
+                </div>
+
+                <div class="tech-grid-3">
+                    <div class="tech-card">
+                        <div class="tech-card-head">
+                            <i class="ph ph-chart-scatter"></i>
+                            <h3>Data Analytics & Machine Learning</h3>
+                        </div>
+                        <p>Pengolahan data statistik, pembersihan dataset, dan segmentasi pola data.</p>
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>NumPy</span>
+                            <span>Matplotlib</span>
+                            <span>Seaborn</span>
+                            <span>Scikit-Learn (K-Means)</span>
+                            <span>Google Colab</span>
+                        </div>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-card-head">
+                            <i class="ph ph-table"></i>
+                            <h3>Spreadsheet & Business Intelligence</h3>
+                        </div>
+                        <p>Agregasi data transaksi skala besar, fungsi logika lanjutan, dan laporan eksekutif.</p>
+                        <div class="skill-tags">
+                            <span>Microsoft Excel</span>
+                            <span>Pivot Table</span>
+                            <span>VLOOKUP / XLOOKUP</span>
+                            <span>SUMIFS / COUNTIFS</span>
+                            <span>IF Bertingkat</span>
+                            <span>Tableau (Dasar)</span>
+                        </div>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-card-head">
+                            <i class="ph ph-database"></i>
+                            <h3>Database, Web & AI Workflow</h3>
+                        </div>
+                        <p>Perancangan basis data relasional, pengembangan web full-stack, dan otomatisasi AI.</p>
+                        <div class="skill-tags">
+                            <span>MySQL</span>
+                            <span>PostgreSQL</span>
+                            <span>PHP 8.2</span>
+                            <span>HTML5 & CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Langflow</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- BARIS 3: SOFT SKILL -->
+            <section class="about-section-block">
+                <div class="block-header">
+                    <h2>Soft Skill</h2>
+                    <span>Karakter Kerja & Kemampuan Interpersonal</span>
+                </div>
+
+                <div class="soft-grid-4">
+                    <div class="soft-card">
+                        <h4><i class="ph ph-magnifying-glass"></i> Ketelitian & Integritas Data</h4>
+                        <p>Memastikan validitas data mentah sebelum dianalisis serta menjunjung tinggi kejujuran empiris tanpa manipulasi hasil.</p>
+                    </div>
+                    <div class="soft-card">
+                        <h4><i class="ph ph-lightbulb"></i> Pemecahan Masalah Analitis</h4>
+                        <p>Menguraikan permasalahan operasional menjadi indikator terukur untuk menemukan akar penyebab dan solusi praktis.</p>
+                    </div>
+                    <div class="soft-card">
+                        <h4><i class="ph ph-presentation-chart"></i> Komunikasi & Storytelling Data</h4>
+                        <p>Menyajikan temuan teknis dan grafik kompleks menjadi ringkasan bisnis yang ringkas dan mudah dipahami.</p>
+                    </div>
+                    <div class="soft-card">
+                        <h4><i class="ph ph-users-three"></i> Adaptif, Disiplin & Kolaboratif</h4>
+                        <p>Terbukti melalui evaluasi nilai A pada seluruh indikator kerja tim, inisiatif, dan kemandirian saat magang industri.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="about.js"></script>
+</body>
+</html>

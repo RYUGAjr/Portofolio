@@ -1,0 +1,277 @@
+:root {
+    --bg-page: #09090b;
+    --text-main: #fafafa;
+    --text-dim: #a1a1aa;
+    --accent: #38bdf8;
+    --linkedin-blue: #0a66c2;
+    --linkedin-hover: #004182;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    height: 100vh;
+    overflow: hidden;
+}
+
+.contact-hero-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.contact-banner-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    z-index: 1;
+}
+
+.contact-gradient-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(9, 9, 11, 0.78) 0%,
+        rgba(9, 9, 11, 0.12) 32%,
+        rgba(9, 9, 11, 0.18) 65%,
+        rgba(9, 9, 11, 0.92) 100%
+    );
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* NAVBAR OVERLAY */
+.topbar-overlay {
+    position: relative;
+    z-index: 10;
+    max-width: 1240px;
+    width: 100%;
+    height: 68px;
+    margin: 0 auto;
+    padding: 0 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+    gap: 16px;
+}
+
+.brand-name {
+    font-weight: 700;
+    font-size: 0.94rem;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+    color: #ffffff;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.nav-tabs {
+    display: flex;
+    gap: 4px;
+    height: 100%;
+    align-items: center;
+}
+
+.tab-link {
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.88rem;
+    font-weight: 500;
+    padding: 0 12px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s, border-color 0.2s;
+    white-space: nowrap;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7);
+}
+
+.tab-link:hover {
+    color: #ffffff;
+}
+
+.tab-link.active {
+    color: #ffffff;
+    font-weight: 600;
+    border-bottom-color: #ffffff;
+}
+
+/* DOCK KONTAK BAWAH BANNER */
+.contact-bottom-area {
+    position: relative;
+    z-index: 10;
+    max-width: 1120px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 28px 38px;
+    animation: fadeUp 0.3s ease;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.contact-dock {
+    width: 100%;
+    background: rgba(15, 15, 19, 0.8);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 16px;
+    padding: 18px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+.c-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    display: grid;
+    place-items: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.c-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    flex: 1;
+}
+
+.c-label {
+    font-size: 0.73rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-dim);
+    margin-bottom: 2px;
+}
+
+.c-text strong {
+    font-size: 0.96rem;
+    font-weight: 600;
+    color: #ffffff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.copy-mini-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text-dim);
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.2s;
+}
+
+.copy-mini-btn:hover {
+    color: #ffffff;
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.dock-divider {
+    width: 1px;
+    height: 38px;
+    background: rgba(255, 255, 255, 0.16);
+    flex-shrink: 0;
+}
+
+.btn-linkedin {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    background: var(--linkedin-blue);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 12px 22px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: background 0.2s, transform 0.2s;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.btn-linkedin:hover {
+    background: var(--linkedin-hover);
+    transform: translateY(-1px);
+}
+
+.btn-linkedin i:first-child {
+    font-size: 1.25rem;
+}
+
+.copy-toast {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: #fafafa;
+    color: #09090b;
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(8px);
+    transition: all 0.25s ease;
+    z-index: 99;
+}
+
+.copy-toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 960px) {
+    body { height: auto; overflow-y: auto; }
+    .contact-hero-wrapper { height: auto; min-height: 100vh; }
+    .topbar-overlay { flex-wrap: wrap; height: auto; padding: 14px 16px; }
+    .nav-tabs { order: 3; width: 100%; overflow-x: auto; padding-top: 8px; }
+    .contact-bottom-area { padding: 160px 16px 28px; }
+    .contact-dock { flex-direction: column; align-items: stretch; gap: 14px; padding: 18px; }
+    .dock-divider { width: 100%; height: 1px; }
+    .btn-linkedin { justify-content: center; }
+}
